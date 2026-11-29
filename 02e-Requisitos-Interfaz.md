@@ -1,5 +1,10 @@
 # Paso 2.5 — Requisitos de Interfaz
 
+> **[EXT-A]** y **[EXT-B]** marcan lo que proviene de las extensiones del
+> equipo definidas en [[01-Extension-Modelo-Verbal]] (A: modo sin conexión,
+> B: auditoría y trazabilidad). Lo que no tiene marca proviene del
+> enunciado original.
+
 _Interacciones con otros sistemas o servicios mencionados o inferidos
 (APIs, pasarelas de pago, servicios de notificación, etc.)._
 
