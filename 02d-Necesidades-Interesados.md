@@ -1,5 +1,10 @@
 # Paso 2.3 — Necesidades de los Interesados
 
+> **[EXT-A]** y **[EXT-B]** marcan lo que proviene de las extensiones del
+> equipo definidas en [[01-Extension-Modelo-Verbal]] (A: modo sin conexión,
+> B: auditoría y trazabilidad). Lo que no tiene marca proviene del
+> enunciado original.
+
 _Derivadas de los actores y las necesidades de negocio: qué necesita
 cada actor para que se cumpla la necesidad de negocio._
 
