@@ -232,4 +232,10 @@ calidad: 3 estratégicos, 5 de apoyo y 7 clave.
 
 ## 4. Diagrama del mapa de procesos
 
-<!-- Arrastra aquí
+El diagrama muestra los tres tipos de procesos y su relación. Los procesos
+de gestión planifican y controlan el trabajo, los de apoyo lo respaldan, y
+los procesos clave construyen el producto por incrementos: al terminar las
+pruebas de calificación de un incremento, el ciclo vuelve al diseño para
+el siguiente.
+
+![Mapa de procesos de GeoDefense](ARRASTRA-AQUI-LA-IMAGEN)
