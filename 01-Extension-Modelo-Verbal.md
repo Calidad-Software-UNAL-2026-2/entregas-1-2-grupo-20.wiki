@@ -1,13 +1,16 @@
 # Paso 1 — Extensión del Modelo Verbal
 
-> **Decisión del equipo:** las dos extensiones de esta página (modo de
-> operación sin conexión y auditoría y trazabilidad de accesos) NO hacen
+> **Decisión del equipo:** las dos extensiones de esta página NO hacen
 > parte del enunciado original. Son decisiones del equipo para completar
-> vacíos que identificamos en el modelo verbal.
+> vacíos que identificamos en el modelo verbal. En el resto del PMP se
+> identifican con estas etiquetas:
+>
+> - **[EXT-A]** Modo de operación sin conexión
+> - **[EXT-B]** Auditoría y trazabilidad de accesos
 
 ## Funcionalidad adicional propuesta por el equipo
 
-### Extensión 1 (decisión del equipo): modo de operación sin conexión
+### [EXT-A] Modo de operación sin conexión (decisión del equipo)
 
 Se propone incorporar un modo de operación sin conexión que permita a los
 operadores de campo consultar los mapas, rutas, ubicaciones de tropas y
@@ -19,7 +22,7 @@ información pendiente y actualizará los datos disponibles. Si dos usuarios
 modificaron la misma información durante la desconexión, el sistema
 avisará al administrador para que resuelva el conflicto.
 
-### Extensión 2 (decisión del equipo): auditoría y trazabilidad de accesos
+### [EXT-B] Auditoría y trazabilidad de accesos (decisión del equipo)
 
 Se propone incorporar un registro automático de quién consultó, creó,
 modificó o eliminó información geoespacial sensible, desde qué dispositivo
@@ -28,7 +31,7 @@ filtrarlos por usuario, fecha o tipo de acción, y recibirá una alerta
 cuando se detecten patrones de uso inusuales, como consultas masivas o
 accesos fuera del horario habitual del usuario.
 
-### Interacción entre las dos extensiones
+### Interacción entre [EXT-A] y [EXT-B]
 
 Las dos extensiones se afectan entre sí: los accesos y modificaciones que
 un operador realiza sin conexión también deben quedar en el registro de
@@ -39,7 +42,7 @@ pueden modificar ni descartar.
 
 ## Requisito de calidad asociado
 
-### Extensión 1 (decisión del equipo): disponibilidad y confiabilidad
+### [EXT-A] Disponibilidad y confiabilidad (decisión del equipo)
 
 El sistema deberá permitir el acceso al 100 % de la información
 geoespacial previamente sincronizada y almacenada localmente en el
@@ -50,7 +53,7 @@ segundos, para un volumen de hasta 50 MB pendientes y una conexión de al
 menos 1 Mbps. Este requisito corresponde a la característica de Fiabilidad
 de la ISO/IEC 25010, en particular a su disponibilidad y recuperabilidad.
 
-### Extensión 2 (decisión del equipo): seguridad y trazabilidad
+### [EXT-B] Seguridad y trazabilidad (decisión del equipo)
 
 El 100 % de los accesos y modificaciones a datos clasificados deberá quedar
 registrado, y los registros no podrán ser alterados ni eliminados por
@@ -60,7 +63,7 @@ responsabilidad (trazabilidad de las acciones).
 
 ## Justificación de la decisión
 
-### Extensión 1: modo de operación sin conexión
+### [EXT-A] Modo de operación sin conexión
 
 El enunciado exige una disponibilidad del 99.9 % y plantea que la solución
 debe estar lista para ser utilizada en el campo, pero no dice qué ocurre
@@ -71,7 +74,7 @@ conexión mantiene el acceso a la información ya almacenada y permite la
 continuidad de las operaciones. La sincronización automática, además,
 mantiene actualizada la información disponible en el sistema.
 
-### Extensión 2: auditoría y trazabilidad de accesos
+### [EXT-B] Auditoría y trazabilidad de accesos
 
 El enunciado pide autenticación de dos factores y cifrado para proteger la
 información sensible, pero no dice cómo se sabrá quién consultó o modificó
