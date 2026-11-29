@@ -1,5 +1,10 @@
 # Paso 2.1 — Actores
 
+> **[EXT-A]** y **[EXT-B]** marcan lo que proviene de las extensiones del
+> equipo definidas en [[01-Extension-Modelo-Verbal]] (A: modo sin conexión,
+> B: auditoría y trazabilidad). Lo que no tiene marca proviene del
+> enunciado original.
+
 _Identificar los actores/roles mencionados o inferibles del modelo verbal
 y de la extensión del Paso 1._
 
