@@ -1,5 +1,10 @@
 # Paso 2.2 — Necesidades del Negocio
 
+> **[EXT-A]** y **[EXT-B]** marcan lo que proviene de las extensiones del
+> equipo definidas en [[01-Extension-Modelo-Verbal]] (A: modo sin conexión,
+> B: auditoría y trazabilidad). Lo que no tiene marca proviene del
+> enunciado original.
+
 _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 
 **Problema de negocio:** la información geográfica que usan los cuerpos de
