@@ -237,5 +237,3 @@ de gestión planifican y controlan el trabajo, los de apoyo lo respaldan, y
 los procesos clave construyen el producto por incrementos: al terminar las
 pruebas de calificación de un incremento, el ciclo vuelve al diseño para
 el siguiente.
-
-![Mapa de procesos de GeoDefense](ARRASTRA-AQUI-LA-IMAGEN)
