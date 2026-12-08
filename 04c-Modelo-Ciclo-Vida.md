@@ -69,36 +69,8 @@ incremento 3 porque depende del modo sin conexión.
 
 ### Diagrama
 
-```mermaid
-mindmap
-  root((1 GeoDefense))
-    1.1 Gestión del proyecto
-      1.1.1 PMP y contrato
-      1.1.2 Riesgos y seguimiento
-      1.1.3 Calidad y medición
-    1.2 Requisitos y arquitectura base
-      1.2.1 Línea base de requisitos
-      1.2.2 Arquitectura base
-      1.2.3 Entornos de trabajo
-    1.3 Incremento 1: acceso seguro y mapa base
-      1.3.1 Construcción
-      1.3.2 Integración y pruebas
-    1.4 Incremento 2: datos, alertas y comunicación
-      1.4.1 Construcción
-      1.4.2 Integración y pruebas
-    1.5 Incremento 3: sin conexión y planificación
-      1.5.1 Construcción
-      1.5.2 Integración y pruebas
-    1.6 Incremento 4: análisis e informes
-      1.6.1 Construcción
-      1.6.2 Integración y pruebas
-    1.7 Pruebas de calificación del sistema
-      1.7.1 Carga y rendimiento
-      1.7.2 Seguridad, usabilidad y sincronización
-    1.8 Transición
-      1.8.1 Despliegue en producción
-      1.8.2 Capacitación y documentación
-```
+<img width="500" alt="GeoDefense Incremental Delivery Framework" src="https://github.com/user-attachments/assets/7cf39038-72a4-4dd7-8fa6-f2651b5a18eb" />
+
 
 ## Justificación
 
