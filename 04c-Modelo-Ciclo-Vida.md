@@ -6,12 +6,100 @@ procesos generado en el Paso 3 (ver `docs/mapa-procesos.md`)._
 
 ## Modelo seleccionado
 
-_(nombre del modelo)_
+**Incremental e iterativo.** GeoDefense se construye en cuatro incrementos
+funcionales, precedidos por una fase inicial de requisitos y arquitectura
+base y seguidos por unas pruebas de calificación del sistema y la
+transición. Dentro de cada incremento, el trabajo se repite en ciclo:
+construcción, integración y pruebas.
 
 ## Orden y relación entre los procesos seleccionados
 
-_(explicación detallada, apoyándose en el mapa de procesos del Paso 3)_
+Los siete procesos clave del [[03a-Mapa-Procesos-Caracterizacion]] se
+ordenan así:
+
+1. **Una sola vez, al inicio:** definición de necesidades y requisitos de
+   los interesados, análisis de requisitos del software y diseño de la
+   arquitectura base. Producen la línea base de requisitos y las decisiones
+   de arquitectura (seguridad, capacidad y sincronización) que condicionan
+   a todos los incrementos.
+2. **Por cada incremento (se repite cuatro veces):** construcción,
+   integración y pruebas de calificación del incremento. Al cerrar un
+   incremento, el equipo revisa los requisitos y la arquitectura para el
+   siguiente, y esa revisión es la parte iterativa del modelo. Los cambios
+   se registran en el issue del requisito afectado.
+3. **Una sola vez, al final:** pruebas de calificación del sistema completo
+   (carga, seguridad, usabilidad y sincronización) y transición
+   (despliegue, capacitación y documentación).
+
+Los procesos de gestión y de apoyo no tienen un lugar fijo en la secuencia,
+sino que acompañan todo el ciclo: la planificación se hace al inicio; la
+evaluación y control y la gestión de riesgos se repiten al cierre de cada
+incremento; y la verificación, la validación, el aseguramiento de la
+calidad, la gestión de la configuración y la medición se aplican en cada
+incremento.
+
+El workflow de GitHub Actions (`docs/mapa-procesos.md`) representa el orden
+de los siete procesos clave como una cadena única. La repetición por
+incrementos no se ve en ese grafo y se describe en esta página y en el
+diagrama.
+
+### Incrementos
+
+| Incremento | Módulos | Requisitos | Valor que entrega | Duración indicativa |
+| ---------- | ------- | ---------- | ----------------- | ------------------- |
+| Fase inicial | | | Requisitos, arquitectura base y entornos | Meses 1 a 3 |
+| 1. Acceso seguro y mapa base | MOD-01, MOD-09, MOD-02 | RF-01 a RF-10 y RF-34 a RF-36 (13) | Usuarios con segundo factor, mapa con capas y accesos a datos sensibles auditados | Meses 4 a 7 |
+| 2. Datos, alertas y comunicación | MOD-03, MOD-04, MOD-07 | RF-11 a RF-18 y RF-27 a RF-29 (11) | Carga y vigencia de datos, alertas y mensajería entre unidades | Meses 8 a 10 |
+| 3. Sin conexión y planificación | MOD-08, MOD-05 y RF-37 | RF-19 a RF-22, RF-30 a RF-33 y RF-37 (9) | Uso en campo sin conexión y planificación de operaciones | Meses 11 a 14 |
+| 4. Análisis e informes | MOD-06 | RF-23 a RF-26 (4) | Análisis de patrones e informes | Meses 15 a 16 |
+| Cierre | | | Pruebas de calificación del sistema y transición | Meses 17 a 18 |
+
+Las duraciones son indicativas y se precisan con PERT en el Paso 6. RF-37
+(sincronizar registros de auditoría sin alteraciones) se entrega en el
+incremento 3 porque depende del modo sin conexión.
+
+### Criterios para cerrar un incremento
+
+- Los requisitos funcionales del incremento cumplen sus criterios de
+  aceptación.
+- Los requisitos no funcionales aplicables fueron verificados.
+- El cliente (el docente, en este proyecto académico) revisó el incremento.
+- La versión quedó etiquetada como línea base en el repositorio.
+- El registro de riesgos se actualizó.
+
+### Diagrama
+
+<img width="4030" height="4375" alt="GeoDefense Incremental Delivery Framework-2026-12-08-005319" src="https://github.com/user-attachments/assets/1c0f8ef6-e9f0-4fcf-b650-927bbde2c574" />
 
 ## Justificación
 
-_(por qué este modelo se adapta al dominio y alcance del proyecto)_
+**Por qué incremental e iterativo.**
+
+- **Duración y valor temprano.** En 18 meses, esperar a un único
+  entregable final es riesgoso. Con incrementos, el cliente recibe pronto un
+  mapa seguro y utilizable (incremento 1) y las funciones se completan por
+  capas.
+- **Requisitos no funcionales exigentes.** Los 10.000 usuarios, la
+  disponibilidad del 99,9 %, la carga en menos de 2 s y la seguridad son
+  difíciles de cumplir. Con incrementos se prueban pronto y se corrige a
+  tiempo, en lugar de descubrir al final que no se alcanzan.
+- **Enunciado incompleto.** El modelo verbal no define qué es "tiempo real"
+  ni con qué sistemas se integra. Iterar permite refinar esos requisitos
+  con el cliente después de cada incremento.
+- **Integración con sistemas existentes.** Es una fuente conocida de riesgo
+  (ver el registro de riesgos). Integrar en cada incremento la reduce frente
+  a dejarla para el final.
+- **Seguridad desde el inicio.** El incremento 1 incluye autenticación y
+  auditoría, de modo que toda funcionalidad posterior nace protegida.
+
+**Alternativas descartadas.**
+
+| Modelo | Por qué no |
+| ------ | ---------- |
+| Cascada | Descubriría tarde los problemas de rendimiento, seguridad e integración, tras muchos meses sin entregar nada. |
+| Paralelo | No hay ramas independientes de trabajo: es un solo producto de software construido por un único equipo. |
+
+**Adaptación al contexto académico.** El cliente es hipotético: el docente
+revisa los incrementos y no hay usuarios reales que validen cada entrega.
+Por eso, la validación con operadores de campo, aunque forma parte del
+proceso de validación, se simula con escenarios y con el cuestionario SUS.
