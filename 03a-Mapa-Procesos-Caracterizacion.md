@@ -237,3 +237,32 @@ de gestión planifican y controlan el trabajo, los de apoyo lo respaldan, y
 los procesos clave construyen el producto por incrementos: al terminar las
 pruebas de calificación de un incremento, el ciclo vuelve al diseño para
 el siguiente.
+
+```mermaid
+flowchart TB
+  subgraph EST["Procesos estratégicos / de gestión"]
+    direction LR
+    P1[Planificación del proyecto]
+    P2[Evaluación y control]
+    P3[Gestión de riesgos]
+  end
+
+  subgraph CLA["Procesos clave"]
+    direction LR
+    C1[Necesidades y requisitos de interesados] --> C2[Análisis de requisitos de software] --> C3[Diseño de arquitectura] --> C4[Construcción] --> C5[Integración] --> C6[Pruebas de calificación] --> C7[Transición]
+    C6 -. siguiente incremento .-> C3
+  end
+
+  subgraph APO["Procesos de apoyo"]
+    direction LR
+    A1[Gestión de configuración]
+    A2[Aseguramiento de calidad]
+    A3[Verificación]
+    A4[Validación]
+    A5[Medición]
+  end
+
+  EST --> CLA
+  APO --> CLA
+  CLA -- "datos de avance y calidad" --> EST
+```
