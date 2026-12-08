@@ -109,7 +109,7 @@ será un hito (Milestone) del cronograma del Paso 6.
 | 1.8.1 | Despliegue en producción | Sistema en operación |
 | 1.8.2 | Capacitación y documentación | Manuales y usuarios capacitados |
 
-<!-- Arrastra aquí la imagen del EDT -->
+<img width="2468" height="8192" alt="GeoDefense Incremental Delivery Framework-2026-12-08-005038" src="https://github.com/user-attachments/assets/883bcdf9-0164-46b6-a70e-0ca1bf7db477" />
 
 ## 6. Índice de entregables del proyecto
 
