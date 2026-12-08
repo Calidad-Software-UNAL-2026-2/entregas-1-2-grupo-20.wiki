@@ -1,24 +1,73 @@
 # Paso 4.1-4.2 — Declaración de Alcance, EDT y Entregables
 
+> **[EXT-A]** y **[EXT-B]** marcan lo que proviene de las extensiones del
+> equipo definidas en [[01-Extension-Modelo-Verbal]] (A: modo sin conexión,
+> B: auditoría y trazabilidad). Lo que no tiene marca proviene del
+> enunciado original.
+
 ## 1. Objetivos del proyecto
 
 | Objetivo | Descripción |
 | -------- | ----------- |
-|          |             |
+| OBJ-1 Centralizar la información | Reunir en una sola plataforma interactiva la información geoespacial que hoy está dispersa entre varias plataformas (necesidad N-1). |
+| OBJ-2 Acelerar las decisiones | Que mapas y datos críticos carguen en menos de 2 s y que los operadores reciban alertas oportunas (N-2; RNF-01, RF-16). |
+| OBJ-3 Apoyar la planificación y el monitoreo | Permitir planificar operaciones y vigilar áreas sensibles sobre el mapa (N-3, N-5). |
+| OBJ-4 Coordinar unidades | Dar a las unidades mensajería, ubicación compartida y avisos dentro de la misma plataforma (N-4). |
+| OBJ-5 Proteger la información sensible | Exigir segundo factor y cifrado, y registrar de forma no alterable los accesos a datos clasificados (N-6, N-9). **[EXT-B]** |
+| OBJ-6 Operar en campo sin conexión | Mantener el uso del sistema ante pérdida de conectividad y sincronizar al reconectar (N-8). **[EXT-A]** |
+| OBJ-7 Integrar y escalar | Usar estándares abiertos para integrarse con sistemas existentes y soportar el crecimiento hasta 10.000 usuarios simultáneos (N-7; RNF-02, RNF-11). |
+| OBJ-8 Entregar una solución lista para campo | Entregar el sistema en 18 meses, por incrementos, listo para usarse en el terreno. |
 
 ## 2. Restricciones del proyecto
 
 | Tipo | Restricción |
 | ---- | ----------- |
-|      |             |
+| Tiempo | Duración estimada de 18 meses. (Enunciado) |
+| Tecnológica | Uso de GIS, bases de datos en la nube y servicios web. (Enunciado) |
+| Tecnológica | Acceso desde móviles y tabletas, con accesibilidad (WCAG 2.1 AA). (Enunciado; norma por supuesto del equipo) |
+| Tecnológica | Integración con sistemas existentes aún no identificados; se hará mediante interfaces estándar. (Enunciado; ver [[02e-Requisitos-Interfaz]]) |
+| Seguridad | Autenticación de dos factores y cifrado de los datos sensibles. (Enunciado) |
+| Seguridad | Los datos sensibles se alojarán en una nube de acceso controlado (privada o soberana). (Supuesto del equipo) |
+| Datos | Durante el proyecto se trabajará con datos geoespaciales sintéticos, no con información militar real. (Supuesto del equipo) |
+| Gestión | Equipo de cinco integrantes, coordinado en GitHub (wiki, issues y Project). (Contexto del curso) |
+| Gestión | Sin cliente real: el docente actúa como cliente hipotético. (Contexto del curso) |
+| Gestión | El presupuesto no está definido en el enunciado; se estima en el Paso 6. (Supuesto del equipo) |
 
 ## 3. Qué entra en el alcance
 
--
+- Los nueve módulos del sistema, con sus 37 requisitos funcionales:
+  autenticación y usuarios (MOD-01), visualización de mapas y capas
+  (MOD-02), gestión de datos geoespaciales (MOD-03), alertas y monitoreo
+  (MOD-04), planificación de operaciones (MOD-05), análisis e informes
+  (MOD-06), comunicación entre unidades (MOD-07), modo sin conexión y
+  sincronización (MOD-08, **[EXT-A]**) y auditoría y trazabilidad (MOD-09,
+  **[EXT-B]**).
+- Los 12 requisitos no funcionales, con sus umbrales.
+- Aplicación web y móvil para operadores, administradores, analistas,
+  comandantes, soporte y auditores.
+- Interfaces con sistemas externos mediante estándares abiertos:
+  cartografía, GPS, notificaciones, proveedor de identidad y sistemas de
+  defensa existentes.
+- Arquitectura, construcción, integración y pruebas de calificación
+  (rendimiento, carga, seguridad, usabilidad y sincronización).
+- Despliegue en producción, capacitación de usuarios y documentación.
 
 ## 4. Qué NO entra en el alcance
 
--
+- Operación y mantenimiento posteriores a la entrega (se declara como brecha
+  del ejercicio).
+- Adquisición y aprovisionamiento de dispositivos móviles y tabletas.
+- Infraestructura física de comunicaciones y conectividad en campo.
+- Producción de cartografía, imágenes e información de inteligencia: el
+  sistema las consume de proveedores, no las genera.
+- Comunicación por voz, radio o video: la comunicación se limita a mensajes,
+  ubicación y avisos.
+- Análisis predictivo o inteligencia artificial: el análisis se limita a
+  filtros, mapas de calor y tendencias.
+- Adaptadores a sistemas propietarios específicos que el cliente no haya
+  definido.
+- Procesos formales de acreditación o certificación de seguridad ante
+  autoridades externas.
 
 > Los criterios de aceptación y las exclusiones no se redactan como
 > secciones separadas: quedan cubiertos implícitamente por los
@@ -26,11 +75,45 @@
 
 ## 5. EDT / WBS
 
-_Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
-Arrastra la imagen/captura directamente a este editor — GitHub la sube
-y genera el enlace automáticamente._
+La EDT descompone el proyecto según el modelo de ciclo de vida incremental
+e iterativo definido en [[04c-Modelo-Ciclo-Vida]]. Cada paquete de nivel 2
+será un hito (Milestone) del cronograma del Paso 6.
+
+| Código | Paquete de trabajo | Entregable |
+| ------ | ------------------ | ---------- |
+| 1 | **GeoDefense** | Sistema listo para uso en campo |
+| 1.1 | Gestión del proyecto | |
+| 1.1.1 | PMP y contrato | PMP y contrato |
+| 1.1.2 | Gestión de riesgos y seguimiento | Registro de riesgos e informes de avance por incremento |
+| 1.1.3 | Aseguramiento de la calidad y medición | Plan de calidad y KPI |
+| 1.2 | Requisitos y arquitectura base | |
+| 1.2.1 | Línea base de requisitos | Requisitos aprobados (issues y páginas 02b a 02e) |
+| 1.2.2 | Arquitectura base | Documento de arquitectura (seguridad, capacidad, sincronización) |
+| 1.2.3 | Entornos de trabajo | Entornos de desarrollo, integración y pruebas |
+| 1.3 | **Incremento 1: acceso seguro y mapa base** | MOD-01, MOD-09 (excepto RF-37) y MOD-02 |
+| 1.3.1 | Construcción de los módulos | Software construido |
+| 1.3.2 | Integración y pruebas del incremento | Incremento probado |
+| 1.4 | **Incremento 2: datos, alertas y comunicación** | MOD-03, MOD-04 y MOD-07 |
+| 1.4.1 | Construcción de los módulos | Software construido |
+| 1.4.2 | Integración y pruebas del incremento | Incremento probado |
+| 1.5 | **Incremento 3: operación sin conexión y planificación** | MOD-08, MOD-05 y RF-37 |
+| 1.5.1 | Construcción de los módulos | Software construido |
+| 1.5.2 | Integración y pruebas del incremento | Incremento probado |
+| 1.6 | **Incremento 4: análisis e informes** | MOD-06 |
+| 1.6.1 | Construcción del módulo | Software construido |
+| 1.6.2 | Integración y pruebas del incremento | Incremento probado |
+| 1.7 | Pruebas de calificación del sistema | |
+| 1.7.1 | Pruebas de carga y rendimiento | Informe (RNF-01, RNF-02, RNF-03) |
+| 1.7.2 | Pruebas de seguridad, usabilidad y sincronización | Informe (RNF-04 a RNF-12) |
+| 1.8 | Transición | |
+| 1.8.1 | Despliegue en producción | Sistema en operación |
+| 1.8.2 | Capacitación y documentación | Manuales y usuarios capacitados |
 
 <!-- Arrastra aquí la imagen del EDT -->
+
+## 6. Índice de entregables del proyecto
+
+(dejar la tabla de la plantilla sin cambios)
 
 ## 6. Índice de entregables del proyecto
 
