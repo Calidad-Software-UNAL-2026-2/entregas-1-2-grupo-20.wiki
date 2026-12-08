@@ -113,10 +113,6 @@ será un hito (Milestone) del cronograma del Paso 6.
 
 ## 6. Índice de entregables del proyecto
 
-(dejar la tabla de la plantilla sin cambios)
-
-## 6. Índice de entregables del proyecto
-
 A continuación se enumeran todos los artefactos que componen este proyecto, dónde viven y qué contienen, a modo de índice rápido de todo el repositorio.
 
 | Artefacto                                         | Ubicación                                                                                          | Contenido, según la rúbrica                                                                                                                                                                                                                |
