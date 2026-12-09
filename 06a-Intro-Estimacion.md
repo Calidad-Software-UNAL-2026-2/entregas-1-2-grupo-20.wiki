@@ -14,7 +14,6 @@ prácticas específicas y genéricas del CMMI asociados a dichos procesos.
 
 ## Desarrollo del tailoring
 
-_## Desarrollo del tailoring
 
 * **Integrante líder de este ejercicio de tailoring:** **[Juan Bastidas — P2]** *(distribución del equipo: distinto de quien lideró el Paso 5 y de los tres integrantes que liderarán cada uno un proceso crítico en el Paso 7)*.
 
@@ -87,7 +86,6 @@ Este documento define cómo se adapta (tailoring) y ejecuta el proceso de **esti
    * **Planning Poker:** Los 5 integrantes estiman en rondas de consenso (escala Fibonacci modificada) los 37 RF y las historias técnicas asociadas a los 12 RNF, obteniendo **272 Story Points (SP)**. Con una velocidad histórica de referencia de **30 horas-persona/SP** (ciclo completo), el esfuerzo estimado es de **8.160 horas-persona**.
    * **Consolidación:** La diferencia entre ambas técnicas es inferior al **2,7 %**, por lo que se adopta el promedio (**8.052 horas-persona**, redondeado a **8.050 horas-persona**) como esfuerzo más probable ($M$) para alimentar las actividades `[ACT-XX]` y el presupuesto.
 2. **Cronograma PERT y Ruta Crítica (SP 2.1):** Cada paquete de trabajo de la EDT (`1.1` a `1.8`) se desglosa en actividades `[ACT-XX]` en GitHub Issues (label `actividad`), definiendo predecesoras y duraciones **Optimista ($O$)**, **Más Probable ($M$)** y **Pesimista ($P$)** para calcular la duración esperada $t_e = (O + 4M + P)/6$ y trazar la ruta crítica hasta el mes 18.
-_
 
 ---
 
