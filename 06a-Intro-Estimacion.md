@@ -15,7 +15,7 @@ prácticas específicas y genéricas del CMMI asociados a dichos procesos.
 ## Desarrollo del tailoring
 
 
-* **Integrante líder de este ejercicio de tailoring:** **[Juan Bastidas — P2]** *(distribución del equipo: distinto de quien lideró el Paso 5 y de los tres integrantes que liderarán cada uno un proceso crítico en el Paso 7)*.
+* **Integrante líder de este ejercicio de tailoring:** **[Juan Camilo Bastidas Alvarez — P2]** *(distribución del equipo: distinto de quien lideró el Paso 5 y de los tres integrantes que liderarán cada uno un proceso crítico en el Paso 7)*.
 
 ### 1. Propósito y documentos complementarios
 Este documento define cómo se adapta (tailoring) y ejecuta el proceso de **estimación de esfuerzos, construcción del cronograma y definición del presupuesto** en **GeoDefense** (Paso 6 de la Entrega 1). Retoma directamente la actividad **6.3.1.3 b)** de la ISO/IEC/IEEE 12207:2017 y las prácticas **SP 1.4** y **SP 2.1** de CMMI PP que quedaron explícitamente pospuestas en el Paso 4 (`04a-Tailoring-Normativo-Planificacion-Proyecto`), tomando como entrada la línea base de requisitos (`02b`–`02e`), la EDT (`04b`), el ciclo de vida incremental e iterativo (`04c`) y el registro de riesgos (`[RSG-01]` a `[RSG-10]`).
