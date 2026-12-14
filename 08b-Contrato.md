@@ -27,7 +27,7 @@ El trabajo se entrega por hitos. Las fechas parten del acta de inicio del 31 de 
 
 | Hito | Entregable | Fecha límite |
 |---|---|---|
-| H1 | PMP aprobado, línea base de requisitos, arquitectura base y entornos | 27 de agosto de 2027 |
+| H1 | PMP aprobado; registro inicial de riesgos; plan de calidad y medición con KPI; línea base de requisitos; arquitectura base y entornos. | 27 de agosto de 2027 |
 | H2 | Incremento 1: usuarios con segundo factor, mapas y capas, auditoría base | 24 de diciembre de 2027 |
 | H3 | Incremento 2: datos geoespaciales, alertas y comunicación entre unidades | 24 de marzo de 2028 |
 | H4 | Incremento 3: modo sin conexión con sincronización, planificación de operaciones y sincronización de auditoría | 21 de julio de 2028 |
