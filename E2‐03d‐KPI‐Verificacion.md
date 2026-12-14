@@ -1,0 +1,27 @@
+# Entrega 2 · Paso 3d — KPI del proceso: Verificación
+
+## 1. Identificación del proceso
+
+- **Proceso:** Verificación (ISO/IEC/IEEE 12207:2017, 6.4.9; CMMI: VER)
+- **Caracterización en la Entrega 1:** [[07e-Proceso-Verificacion]]
+- **Por qué fue crítico:** Es el proceso que genera la evidencia objetiva del cumplimiento de los requisitos no funcionales más exigentes y de mayor riesgo técnico: tiempos de carga `< 2 s` con `10 000` usuarios (`#50` `[RNF-01]`, `#51` `[RNF-02]`), sincronización sin pérdida en modo offline (`#53` `[RNF-04]`) y auditoría inmutable (`#56` `[RNF-07]`). Si la verificación se posterga hasta la calificación final (`#88` `[ACT-16]` / EDT 1.7), los defectos derivados de `#62` (`[RSG-02]`), `#69` (`[RSG-03]`) y `#66` (`[RSG-04]`) se descubren tarde, cuando su corrección dispara costos y rompe el cronograma.
+
+## 2. Objetivo GQM
+
+> **Objetivo:** Analizar el proceso de verificación con el propósito de controlarlo y mejorarlo con respecto a la cobertura de procedimientos de prueba sobre RNF críticos, la disciplina de revisión por pares en integraciones y la contención temprana de defectos críticos antes de la fase de calificación, desde el punto de vista del líder de verificación (P5) y el arquitecto de seguridad (P1), en el contexto del proyecto GeoDefense.
+
+## 3. Preguntas
+
+| # | Pregunta | Origen (RNF, riesgo o actividad, con `#NN`) |
+| :--- | :--- | :--- |
+| **P1** | ¿Cuentan todos los requisitos no funcionales críticos con un procedimiento de verificación reproducible y evidencia objetiva ejecutada al cierre de cada incremento, sin esperar hasta `ACT-16`? | `#50` (`[RNF-01]`), `#51` (`[RNF-02]`), `#53` (`[RNF-04]`), `#56` (`[RNF-07]`), `#88` (`[ACT-16]`) |
+| **P2** | ¿Se cumple rigurosamente la revisión por pares (`VER SG 2`) en todas las solicitudes de integración (**pull requests**) antes de incorporar código a la rama principal? | `#54` (`[RNF-05]`), `#55` (`[RNF-06]`), `#66` (`[RSG-04]`), `#76` (`[ACT-06]`) |
+| **P3** | ¿Qué proporción de los defectos críticos de rendimiento, sincronización y seguridad son detectados y corregidos dentro de los incrementos (`H2`–`H5`) en lugar de filtrarse hasta las pruebas de calificación del sistema (`H6`)? | `#62` (`[RSG-02]`), `#69` (`[RSG-03]`), `#66` (`[RSG-04]`), `#83` (`[ACT-13]`), `#88` (`[ACT-16]`) |
+
+## 4. KPI
+
+| KPI | Pregunta que responde | Fórmula y definición operativa | Escala | Meta | Umbral de alerta | Justificación de meta y umbral |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **KPI-1: Cobertura de RNF con procedimiento de verificación y evidencia ejecutada** | P1 | `X = (A / B) × 100`<br>**A:** Número de requisitos no funcionales aplicables al incremento que cuentan con caso/script de prueba definido en la matriz de verificación y evidencia ejecutada archivada.<br>**B:** Total de RNF aplicables al incremento según `[[04c-Modelo-Ciclo-Vida]]`.<br>**Fuente:** Matriz de verificación, scripts en repositorio e informes de verificación de cierre de incremento (`VER SP 1.1`, `SP 3.2`).<br>**Frecuencia:** Al cierre de cada incremento (`H2` a `H5`) y en calificación (`H6`). | Porcentaje (`0–100 %`) | `100 %` | `< 90 %` | En `[[07e-Proceso-Verificacion]]` (§4.6) se establece como regla de cierre que ningún incremento finaliza si un RNF aplicable carece de método o evidencia de verificación. Un valor `< 90 %` indica acumulación de deuda técnica de pruebas hacia `#88` (`[ACT-16]`). |
+| **KPI-2: Tasa de cumplimiento de revisión por pares antes de integración** | P2 | `X = (A / B) × 100`<br>**A:** Número de **pull requests** integrados a la rama principal que cuentan con aprobación explícita y lista de chequeo revisada por un integrante distinto al autor.<br>**B:** Número total de **pull requests** integrados a la rama principal en el periodo.<br>**Fuente:** Historial de **Pull Requests** en GitHub (`VER SP 2.1`, `SP 2.2`).<br>**Frecuencia:** Semanal y al cierre de cada incremento (`H2` a `H5`). | Porcentaje (`0–100 %`) | `100 %` | `< 95 %` | Dado que el equipo no cuenta con auditoría externa independiente (brecha declarada en `[[08a-PMP]]` §7.4), la revisión cruzada obligatoria (`100 %`) es la barrera principal contra errores de cifrado (`#55` `[RNF-06]`) o alteración de bitácoras (`#66` `[RSG-04]`). |
+| **KPI-3: Eficiencia de contención temprana de defectos críticos (DRE por incremento)** | P3 | `DRE = (D_inc / (D_inc + D_cal)) × 100`<br>**D_inc:** Defectos críticos o mayores (incumplimiento de umbrales de carga, sincronización o seguridad) detectados y cerrados durante las revisiones y pruebas de cada incremento (`ACT-06`, `ACT-10`, `ACT-13`, `ACT-15`).<br>**D_cal:** Defectos críticos detectados posteriormente en la calificación final (`ACT-16` / `ACT-17`) que debieron hallarse antes.<br>**Fuente:** Registro de defectos en GitHub Issues e informes de verificación (`VER SP 2.3`, `SP 3.2`).<br>**Frecuencia:** Al cierre de cada incremento y consolidado en `H6` (`#88` `[ACT-16]`). | Porcentaje (`0–100 %`) | `≥ 90 %` | `< 80 %` | La justificación central de `[[07e-Proceso-Verificacion]]` es evitar que fallas de `#62` (`[RSG-02]`) o `#69` (`[RSG-03]`) lleguen a `H6`, donde corregirlas costaría hasta 20 días hábiles sin pago adicional (`[[08b-Contrato]]` Cláusula 12.2). Contener al menos el `90 %` en los incrementos protege la entrega final. |
