@@ -34,6 +34,7 @@
 - Paso 2: [[E2-02a-Calidad-En-Uso]]
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
+  - [[E2-03b-KPI-Proceso-Definicion-Requisitos]]
   - [[E2‐03c‐KPI‐Evaluacion‐Control]]
   - [[E2‐03d‐KPI‐Verificacion]]
   - _(agregar aquí cada proceso: E2-03b-KPI-Nombre, E2-03c-KPI-Nombre, ...)_
