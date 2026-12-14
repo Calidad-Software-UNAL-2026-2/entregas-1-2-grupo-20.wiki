@@ -76,8 +76,7 @@
 ## 5. EDT / WBS
 
 La EDT descompone el proyecto según el modelo de ciclo de vida incremental
-e iterativo definido en [[04c-Modelo-Ciclo-Vida]]. Cada paquete de nivel 2
-será un hito (Milestone) del cronograma del Paso 6.
+e iterativo definido en [[04c-Modelo-Ciclo-Vida]]. Los paquetes de nivel 2 se agrupan en siete hitos (Milestones) del cronograma del Paso 6: H1 agrupa los paquetes 1.1 y 1.2; H2 corresponde al 1.3; H3 al 1.4; H4 al 1.5; H5 al 1.6; H6 al 1.7; y H7 al 1.8.
 
 | Código | Paquete de trabajo | Entregable |
 | ------ | ------------------ | ---------- |
