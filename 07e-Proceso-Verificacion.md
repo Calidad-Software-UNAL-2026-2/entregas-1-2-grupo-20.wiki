@@ -3,7 +3,7 @@
 ## 1. Identificación del proceso
 
 - **Nombre del proceso:** Verificación (ISO/IEC/IEEE 12207:2017, 6.4.9; CMMI: Verification)
-- **Líder del ejercicio:** P5
+- **Líder del ejercicio:** Juan Sebastian Perez Coronado (P5)
 - **Relacionado con (de la tabla de selección de 07a):** Calidad y Riesgos
 - **Justificación de la selección:** Es el proceso que aporta la evidencia de los requisitos de mayor riesgo técnico: rendimiento, concurrencia, sincronización y trazabilidad. Si se hace tarde, los defectos aparecen en la calificación (EDT 1.7), cuando corregirlos es más costoso: `[RSG-02]` (tiempo de carga con alta concurrencia), `[RSG-03]` (conflictos de sincronización) y `[RSG-04]` (trazabilidad de auditoría sin conexión) solo se descubren probando.
 
