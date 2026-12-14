@@ -35,7 +35,7 @@
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
   - [[E2-03b-KPI-Proceso-Definicion-Requisitos]]
-  - [[E2‐03c-KPI-Evaluacion-Control]]
+  - [[E2-03c-KPI-Evaluacion-Control]]
   - [[E2-03d-KPI-Verificacion]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
 - Paso 5: [[E2-05a-Practicas-Mejora-Continua]]
