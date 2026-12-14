@@ -12,11 +12,11 @@ Registren aquí el reparto antes de empezar.
 
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
-| | Paso 5 — gestión de riesgos |
-| | Paso 6 — estimación, cronograma y presupuesto |
-| | Paso 7 — proceso 1: |
-| | Paso 7 — proceso 2: |
-| | Paso 7 — proceso 3: |
+|Tomás Cardona Espejo (tcardonaes21) | Paso 5 — gestión de riesgos |
+|Juan Camilo Bastidas Alvarez (Basly7) | Paso 6 — estimación, cronograma y presupuesto |
+|Jeison Steven Montilla Diaz (jmontUN) | Paso 7 — proceso 1: |
+|Angel Sebastian Cuaran Cruz (Angelsebastian0) | Paso 7 — proceso 2: |
+|Juan Sebastian Perez Coronado (Sebaxwz) | Paso 7 — proceso 3: |
 
 ## Estado de la entrega
 
