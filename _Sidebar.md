@@ -20,7 +20,7 @@
 - Paso 7:
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
-  - [[07c-Proceso-Definicion-Requisitos]]
+  - [[07c-Proceso-Definicion-Requisitos.]]
   - [[07d-Proceso-Evaluacion-Control]]
   - [[07e-Proceso-Verificacion]]
 - Paso 8:
