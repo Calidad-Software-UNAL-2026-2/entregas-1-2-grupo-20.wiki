@@ -3,7 +3,7 @@
 ## 1. Identificación del proceso
 
 - **Nombre del proceso:** Definición de necesidades y requisitos de los interesados (ISO/IEC/IEEE 12207:2017, 6.4.2; CMMI: Requirements Development y Requirements Management)
-- **Líder del ejercicio:** P3 Angel Sebastian Cuaran Cruz
+- **Líder del ejercicio:** Angel Sebastian Cuaran Cruz (P3)
 - **Relacionado con (de la tabla de selección de 07a):** Calidad y Riesgos
 - **Justificación de la selección:** Aparece en las tres tablas de 07a y es la causa más probable de defectos de calidad: un requisito no funcional sin umbral medible produce un sistema que cumple lo funcional pero no la calidad exigida. Enfrenta `[RSG-07]` (ambigüedad en definiciones operativas, exposición alta) y `[RSG-01]` (interfaces no definidas), y su actividad `[ACT-04]` abre la ruta crítica.
 
