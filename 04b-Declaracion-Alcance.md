@@ -83,7 +83,7 @@ e iterativo definido en [[04c-Modelo-Ciclo-Vida]]. Los paquetes de nivel 2 se ag
 | 1 | **GeoDefense** | Sistema listo para uso en campo |
 | 1.1 | Gestión del proyecto | |
 | 1.1.1 | PMP y contrato | PMP y contrato |
-| 1.1.2 | Gestión de riesgos y seguimiento | Registro de riesgos e informes de avance por incremento |
+| 1.1.2 | Gestión de riesgos y seguimiento | Registro inicial de riesgos para H1 y seguimiento e informes de avance durante los incrementos. |
 | 1.1.3 | Aseguramiento de la calidad y medición | Plan de calidad y KPI |
 | 1.2 | Requisitos y arquitectura base | |
 | 1.2.1 | Línea base de requisitos | Requisitos aprobados (issues y páginas 02b a 02e) |
