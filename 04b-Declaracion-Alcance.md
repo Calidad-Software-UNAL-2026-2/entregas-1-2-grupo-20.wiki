@@ -51,11 +51,11 @@
 - Arquitectura, construcción, integración y pruebas de calificación
   (rendimiento, carga, seguridad, usabilidad y sincronización).
 - Despliegue en producción, capacitación de usuarios y documentación.
+- Elaboración y entrega de procedimientos y documentación para el mantenimiento y actualización del sistema, con transferencia de conocimiento al cliente.
 
 ## 4. Qué NO entra en el alcance
 
-- Operación y mantenimiento posteriores a la entrega (se declara como brecha
-  del ejercicio).
+- El servicio continuo de operación y mantenimiento después de la garantía de tres meses; se contrataría por separado.
 - Adquisición y aprovisionamiento de dispositivos móviles y tabletas.
 - Infraestructura física de comunicaciones y conectividad en campo.
 - Producción de cartografía, imágenes e información de inteligencia: el
