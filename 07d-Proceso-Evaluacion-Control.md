@@ -3,7 +3,7 @@
 ## 1. Identificación del proceso
 
 - **Nombre del proceso:** Evaluación y control del proyecto (ISO/IEC/IEEE 12207:2017, 6.3.2; CMMI: Project Monitoring and Control)
-- **Líder del ejercicio:** P4 (Persona 7b)
+- **Líder del ejercicio:** Jeison Steven Montilla Diaz
 - **Relacionado con (de la tabla de selección de 07a):** Ruta crítica y Riesgos
 - **Justificación de la selección:** La ruta crítica reúne 14 de las 18 actividades del cronograma y su colchón es de solo 13,8 días (85,4 % de probabilidad de cumplir el plazo de 390 días): una desviación no detectada a tiempo llega a la entrega final. Es además el proceso que activa las contingencias de `[RSG-08]` (cuello de botella del Incremento 3) y `[RSG-01]` (interfaces con sistemas de defensa).
 
