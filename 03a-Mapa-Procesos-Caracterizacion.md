@@ -29,7 +29,7 @@ calidad: 3 estratégicos, 5 de apoyo y 7 clave.
 
 | Proceso | Decisión | Justificación |
 |---|---|---|
-| Mantenimiento | Excluido | La operación y el mantenimiento posteriores a la entrega quedan fuera del alcance de este ejercicio. Se declara como brecha. |
+| Mantenimiento | Excluido | La operación y el mantenimiento posteriores a al periodo de garantía de tres (3) meses quedan fuera del alcance de este ejercicio. Se declara como brecha. |
 | Diseño detallado | Excluido | Se aborda dentro del proceso de diseño de arquitectura, dado el alcance del ejercicio. |
 | Procesos de acuerdo (adquisición y suministro) | Excluidos | La relación con el cliente se formaliza en el contrato (Paso 8), no como proceso de ciclo de vida. |
 | Procesos organizacionales (portafolio, recursos humanos, infraestructura) | Excluidos | Exceden un proyecto único. |
