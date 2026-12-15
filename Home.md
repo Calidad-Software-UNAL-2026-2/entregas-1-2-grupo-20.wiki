@@ -14,9 +14,9 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 |Tomás Cardona Espejo (tcardonaes21) | Paso 5 — gestión de riesgos |
 |Juan Camilo Bastidas Alvarez (Basly7) | Paso 6 — estimación, cronograma y presupuesto |
-|Jeison Steven Montilla Diaz (jmontUN) | Paso 7 — proceso 1: |
-|Angel Sebastian Cuaran Cruz (Angelsebastian0) | Paso 7 — proceso 2: |
-|Juan Sebastian Perez Coronado (Sebaxwz) | Paso 7 — proceso 3: |
+|Jeison Steven Montilla Diaz (jmontUN) | Paso 7 — proceso 1: Definición de necesidades y requisitos de los interesados|
+|Angel Sebastian Cuaran Cruz (Angelsebastian0) | Paso 7 — proceso 2: Definición de necesidades y requisitos de los interesados|
+|Juan Sebastian Perez Coronado (Sebaxwz) | Paso 7 — proceso 3: Verificación|
 
 ## Estado de la entrega
 
